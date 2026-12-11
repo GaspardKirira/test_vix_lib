@@ -1,0 +1,12 @@
+format = 1
+
+[project]
+name = "testlib"
+
+[[targets]]
+name = "testlib"
+kind = "static"
+sources = ["src/math.cpp"]
+
+[targets.includes]
+public = ["include"]

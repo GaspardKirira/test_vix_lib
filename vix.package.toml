@@ -1,0 +1,12 @@
+format = 1
+
+[package]
+source = "git"
+
+[integration]
+type = "native-vix"
+include-roots = ["include"]
+
+[[exports]]
+name = "testlib"
+project-target = "testlib"
